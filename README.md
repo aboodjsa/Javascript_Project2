@@ -1,6 +1,7 @@
 JavaScript Functions Practice
 
-This project contains a collection of beginner-friendly JavaScript functions to practice string manipulation, array operations, and mathematical computations. Each function is clearly explained and includes example usage.
+This project contains a collection of beginner-friendly JavaScript functions to practice string manipulation, array operations,
+and mathematical computations. Each function is clearly explained and includes example usage.
 
 📁 Contents
 
@@ -16,7 +17,7 @@ Example: "hello world" → 11
 
 capitalizeWords(sentence)
 Capitalizes the first letter of every word.
-Example: "my name is ali" → "My Name Is Abood jamal"
+Example: "my name is abood jamal" → "My Name Is Abood jamal"
 
 🔢 Array Functions
 findMax(arr)
