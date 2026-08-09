@@ -3,9 +3,9 @@ JavaScript Functions Practice
 This project contains a collection of beginner-friendly JavaScript functions to practice string manipulation, array operations,
 and mathematical computations. Each function is clearly explained and includes example usage.
 
-📁 Contents
+ Contents
 
-🔤 String Manipulation
+ String Manipulation
 reverseString(str)
 Reverses the given string.
 Example: "hello" → "olleh"
@@ -19,7 +19,7 @@ capitalizeWords(sentence)
 Capitalizes the first letter of every word.
 Example: "my name is abood jamal" → "My Name Is Abood jamal"
 
-🔢 Array Functions
+ Array Functions
 findMax(arr)
 Returns the maximum number in an array.
 Example: [3, 7, 1, 9] → 9
@@ -36,7 +36,7 @@ filterArray(arr, condition)
 Filters elements based on a condition function.
 Example: [1, 2, 3, 4, 5], n => n > 3 → [4, 5]
 
-🧮 Mathematical Functions
+ Mathematical Functions
 factorial(n)
 Returns the factorial of n.
 Example: 5! → 120
@@ -49,7 +49,7 @@ fibonacci(n)
 Returns an array of the first n Fibonacci numbers.
 Example: fibonacci(6) → [0, 1, 1, 2, 3, 5]
 
-🧪 How to Use
+ How to Use
 You can run this code:
 
 In the browser:
